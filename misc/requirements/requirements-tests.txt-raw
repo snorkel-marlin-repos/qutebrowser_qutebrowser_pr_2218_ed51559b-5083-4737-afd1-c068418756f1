@@ -1,0 +1,23 @@
+beautifulsoup4
+CherryPy
+coverage
+Flask
+httpbin
+hypothesis
+pytest!=3.0.5
+pytest-bdd
+pytest-catchlog
+pytest-cov
+pytest-faulthandler
+pytest-instafail
+pytest-mock
+pytest-qt
+pytest-repeat
+pytest-rerunfailures
+pytest-travis-fold
+pytest-warnings
+pytest-xvfb
+vulture
+
+#@ ignore: Jinja2, MarkupSafe
+#@ filter: pytest != 3.0.5
